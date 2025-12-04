@@ -1,0 +1,1 @@
+This document relates to an insurance claim form. It contains fields like claim number, policy number, insured name, date of loss, incident description, and damage details.

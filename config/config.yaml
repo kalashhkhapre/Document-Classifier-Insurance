@@ -1,0 +1,53 @@
+# Model Configuration
+classification:
+  # Document categories
+  labels:
+    - Claim Form
+    - Inspection Report
+    - Invoice
+    - Policy Document
+    - Correspondence
+  
+  # Zero-shot classification model
+  zero_shot_model: "facebook/bart-large-mnli"
+  
+  # Embedding model for similarity
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  
+  # Ensemble weights (must sum to 1.0)
+  ensemble_weights:
+    zero_shot: 0.6
+    embedding: 0.4
+  
+  # Minimum confidence threshold
+  confidence_threshold: 0.5
+  
+  # Use GPU if available
+  use_gpu: false
+
+# PDF Processing
+pdf_processing:
+  # Maximum pages to process (0 = all pages)
+  max_pages: 0
+  
+  # OCR resolution for scanned documents
+  ocr_resolution: 300
+  
+  # Fallback to OCR if text extraction fails
+  auto_ocr_fallback: true
+
+# Text Preprocessing
+preprocessing:
+  # Maximum characters per chunk
+  max_chunk_size: 3000
+  
+  # Remove special characters
+  remove_special_chars: true
+  
+  # Convert to lowercase
+  lowercase: true
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

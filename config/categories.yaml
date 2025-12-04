@@ -1,0 +1,64 @@
+# Document Category Definitions
+categories:
+  claim_form:
+    name: "Claim Form"
+    description: "Insurance claim forms containing claim number, policy details, loss information, and claimant information"
+    keywords:
+      - claim number
+      - claim no
+      - claimant
+      - loss date
+      - incident
+      - damage description
+    
+  inspection_report:
+    name: "Inspection Report"
+    description: "Property or vehicle inspection reports with findings, assessments, and inspector details"
+    keywords:
+      - inspection
+      - inspector
+      - assessment
+      - findings
+      - condition report
+      - site visit
+      - survey
+    
+  invoice:
+    name: "Invoice"
+    description: "Billing documents with invoice numbers, line items, amounts, and payment terms"
+    keywords:
+      - invoice
+      - invoice number
+      - invoice #
+      - bill
+      - amount due
+      - total amount
+      - payment terms
+      - line items
+    
+  policy_document:
+    name: "Policy Document"
+    description: "Insurance policy documents containing coverage details, terms, conditions, and policy schedules"
+    keywords:
+      - policy number
+      - policy no
+      - coverage
+      - premium
+      - insured
+      - effective date
+      - terms and conditions
+      - exclusions
+      - policy schedule
+    
+  correspondence:
+    name: "Correspondence"
+    description: "Letters, emails, or formal communication between insurer and customer"
+    keywords:
+      - dear
+      - sincerely
+      - regards
+      - letter
+      - subject
+      - reference
+      - re:
+      - attention
